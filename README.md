@@ -2,8 +2,7 @@
 ## Hybrid Interpolation + Random Forest Pipeline
 
 **Institution:** Indian Institute of Technology Hyderabad  
-**Department:** Civil Engineering  
-**Team:** Vaishnavi Arruru · Adarsh · Ananya Reddy · Pranay  
+**Department:** Civil Engineering    
 **Year:** 2025
 
 ---
