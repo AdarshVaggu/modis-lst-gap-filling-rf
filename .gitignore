@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+outputs/
+*.pkl
+
+data/*.npy
+data/*.tif
+
+.ipynb_checkpoints/
+.vscode/
+.idea/
